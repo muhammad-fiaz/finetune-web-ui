@@ -9,3 +9,5 @@
 /cookbook/main.lib
 /config.toml
 /cookbook/
+config.bat
+node_modules
