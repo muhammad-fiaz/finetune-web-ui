@@ -4,7 +4,6 @@ from ui.components.FineTuneHandler import FineTuneHandler
 from webui import  FineTuneUI
 from modules.arguments import parse_arguments
 
-
 def main(args):
     # Initialize the config manager and load the config
     config = config_manager.load_config()
@@ -16,7 +15,6 @@ def main(args):
 
     # Check for ssr_mode, either through command line or config file
     ssr_mode = args.ssr_mode if args.ssr_mode is not None else config["project_host"]["ssr_mode"]
-
 
     if debug_mode:
         logly.setLevel("DEBUG")  # Set log level to DEBUG if debugging is enabled
@@ -36,7 +34,6 @@ def main(args):
     app.launch(server_name=args.host or config["project_host"]["host"],
                server_port=args.port or config["project_host"]["port"],
                debug=debug_mode, ssr_mode=ssr_mode)
-
 
 if __name__ == "__main__":
     # Parse arguments using the separate arguments file
